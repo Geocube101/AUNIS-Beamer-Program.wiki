@@ -27,3 +27,6 @@ The beamer status container shows the current status code of a selected beamer
 ## Beamer Control Modifications
 *(Two buttons on top right of screen)*  
 The beamer control mod buttons control the beamer control (manual or automatic) and beamer state respectively  
+The "Toggle Control State" button controls whether the program controls the selected beamer or the user and has two modes:  
++ Automatic: The program will control the beamer and determine its role
++ Manual: The user will control the beamer and determine its role (via the "Toggle State" button)
